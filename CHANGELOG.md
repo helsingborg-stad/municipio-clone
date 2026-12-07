@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [1.6.9](https://github.com/helsingborg-stad/municipio-clone/compare/v1.6.8...v1.6.9) (2026-12-07)
+
+
+### Miscellaneous Chores
+
+* update wpservice to 3.0.0 ([#51](https://github.com/helsingborg-stad/municipio-clone/issues/51)) ([d28e5cf](https://github.com/helsingborg-stad/municipio-clone/commit/d28e5cf171211d3be05ee6f828b4305e0e06c41e))
+
 ## [1.6.8](https://github.com/helsingborg-stad/municipio-clone/compare/v1.6.7...v1.6.8) (2026-11-24)
 
 
